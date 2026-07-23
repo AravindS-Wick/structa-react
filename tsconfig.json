@@ -9,9 +9,11 @@
     "skipLibCheck": true,
     "esModuleInterop": true,
     "jsx": "react-jsx",
+    "rootDir": "../..",
     "paths": {
       "@aravi1008/ui-react": ["../aravindhan-ui-mat/packages/react/src/index.ts"]
     }
   },
-  "include": ["src"]
+  "include": ["src"],
+  "exclude": ["src/stories", "**/*.stories.tsx"]
 }
